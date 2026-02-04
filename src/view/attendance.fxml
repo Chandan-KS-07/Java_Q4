@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns="http://javafx.com/javafx/25"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.AttendanceController">
+
+    <Label text="Employee Attendance System"
+           style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+    <GridPane hgap="10" vgap="10">
+
+        <Label text="Employee ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="empIdField" promptText="Enter Employee ID"
+                   GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Date:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <DatePicker fx:id="datePicker"
+                    GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Status:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="statusCombo"
+                  GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+    </GridPane>
+
+    <Button text="Mark Attendance"
+            onAction="#markAttendance"
+            style="-fx-font-size: 14px;"/>
+
+    <Label fx:id="messageLabel"
+           style="-fx-text-fill: green;"/>
+
+</VBox>
